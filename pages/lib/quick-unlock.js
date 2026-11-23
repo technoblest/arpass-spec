@@ -21,8 +21,8 @@
 //   そのときも同じく web/ のコミットを足す。
 // ============================================================================
 
-import { signedFetch } from "./client-auth.js?v=20bb8232";
-import { getActiveProfileId } from "./profiles.js?v=7762257b";
+import { signedFetch } from "./client-auth.js?v=957c4e77";
+import { getActiveProfileId } from "./profiles.js?v=3b8088da";
 
 const QU_STORAGE_PREFIX = "arpass_qu_v1__";
 

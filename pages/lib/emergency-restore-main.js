@@ -49,7 +49,7 @@ import {
 
 import {
   authenticateWithPasskey,
-} from "./vault-client.js?v=985323e9";
+} from "./vault-client.js?v=6dd01be1";
 import { generateOtpauthQrSvg } from "./qr.js?v=0a65c9a6";
 // 2026-11-08: マスターがダイスの言葉 (8 語。2026-11-09 に 7 語から変えた) のときは、各国語の語でも英語の語でも受け付ける。
 //   単語表と照合の決まりは Web と同じもの (dicewords.js + wordlist/)。設計書 6.3 節・5 章。
@@ -808,7 +808,7 @@ async function runDecryptPasskey() {
     const tag = decoded.appNameTag;   // decodeUserIdV7 は {name, value}(b64u 文字列)を返す
     const candidates = await findVaultTxByTag(tag);
     if (candidates.length === 0) {
-      setStatus(statusEl, "Arweave 上に vault が見つかりません(Master かパスキーが違う可能性)。", "err");
+      setStatus(statusEl, "Arweave 上に vault が見つかりません(マスターパスワードかパスキーが違う可能性)。", "err");
       return;
     }
     const credIdHash = await credentialIdToHash(credentialId);
@@ -869,7 +869,7 @@ const DICE_JA = {
   "app.dice.loading": "単語表を読み込み中…",
   "app.dice.load_failed": "単語表を読み込めませんでした。",
   "app.dice.paste_hint": "8 語をまとめて貼り付けることもできます。",
-  "app.dice.text_hint": "自分で決めたマスター（以前からのもの）は、こちらに今までどおり入力してください。",
+  "app.dice.text_hint": "自分で決めたマスターパスワード（以前からのもの）は、こちらに今までどおり入力してください。",
 };
 const diceTr = (key) => (LANG === "ja" ? DICE_JA[key] : null) || key;
 
@@ -998,8 +998,8 @@ function init() {
       hide(pkBtn);
       const note = document.createElement("p");
       note.className = "hint";
-      note.setAttribute("data-ja", "\u203b Passkey / YubiKey は WebAuthn の仕様上 arpass.io と同一 origin でのみ使えます。 このミラーからは Master + Recovery をご利用ください。");
-      note.setAttribute("data-en", "Note: Passkey / YubiKey (WebAuthn) only work on the arpass.io origin. From this mirror, use Master + Recovery.");
+      note.setAttribute("data-ja", "\u203b Passkey / YubiKey は WebAuthn の仕様上 arpass.io と同一 origin でのみ使えます。 このミラーからはマスターパスワード + Recovery をご利用ください。");
+      note.setAttribute("data-en", "Note: Passkey / YubiKey (WebAuthn) only work on the arpass.io origin. From this mirror, use your master password + Recovery.");
       note.textContent = LANG === "ja" ? note.getAttribute("data-ja") : note.getAttribute("data-en");
       pkBtn.parentElement && pkBtn.parentElement.appendChild(note);
     }

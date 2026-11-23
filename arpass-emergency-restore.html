@@ -125,8 +125,8 @@
   <div class="banner">
     <strong data-ja="このツールについて"
             data-en="About this tool">このツールについて</strong><br>
-    <span data-ja="Arpass のサービスが利用できなくなった場合でも、 server を介さずに自分の vault を復号できる、 データの永続性を保証するためのツールです（個人・法人 両対応）。 個人 vault は Master ＋ Recovery（または Passkey）だけで復号できます。 法人 vault は加えて、 管理者が発行した K1 ファイルが必要です。 通常は app.html から普通に unlock してください。"
-          data-en="A data-permanence tool that lets you decrypt your vault without the Arpass server, should the Arpass service ever become unavailable. Works for both personal and business vaults. A personal vault needs only your Master + Recovery (or Passkey). A business vault additionally needs the K1 file issued by your admin. During normal operation, just unlock from app.html."></span>
+    <span data-ja="Arpass のサービスが利用できなくなった場合でも、 server を介さずに自分の vault を復号できる、 データの永続性を保証するためのツールです（個人・法人 両対応）。 個人 vault はマスターパスワード ＋ Recovery（または Passkey）だけで復号できます。 法人 vault は加えて、 管理者が発行した K1 ファイルが必要です。 通常は app.html から普通に unlock してください。"
+          data-en="A data-permanence tool that lets you decrypt your vault without the Arpass server, should the Arpass service ever become unavailable. Works for both personal and business vaults. A personal vault needs only your master password + Recovery (or Passkey). A business vault additionally needs the K1 file issued by your admin. During normal operation, just unlock from app.html."></span>
   </div>
 
   <!-- STEP 1: factors -->
@@ -178,13 +178,13 @@
     <h2><span class="step-num">4</span><span
         data-ja="復号" data-en="Decrypt">復号</span></h2>
     <button id="decrypt-btn" class="btn-primary" type="button"
-            data-ja="復号する (Master + Recovery)" data-en="Decrypt (Master + Recovery)">復号する (Master + Recovery)</button>
+            data-ja="復号する (マスターパスワード + Recovery)" data-en="Decrypt (master password + Recovery)">復号する (マスターパスワード + Recovery)</button>
     <button id="decrypt-btn-passkey" class="btn-outline" type="button"
-            data-ja="Recovery が無い → Passkey で復旧 (Master + Passkey)"
-            data-en="No Recovery key? Restore with Passkey (Master + Passkey)"
-            style="margin-top:8px;">Recovery が無い → Passkey で復旧 (Master + Passkey)</button>
-    <p class="hint" data-ja="Personal vault は Master + (Recovery または Passkey) の 2 つで復旧できます。K1 ファイルは Business vault のみ必要です。"
-       data-en="A Personal vault can be restored with Master + (Recovery or Passkey). The K1 file is only for Business vaults."></p>
+            data-ja="Recovery が無い → Passkey で復旧 (マスターパスワード + Passkey)"
+            data-en="No Recovery key? Restore with Passkey (master password + Passkey)"
+            style="margin-top:8px;">Recovery が無い → Passkey で復旧 (マスターパスワード + Passkey)</button>
+    <p class="hint" data-ja="Personal vault はマスターパスワード + (Recovery または Passkey) の 2 つで復旧できます。K1 ファイルは Business vault のみ必要です。"
+       data-en="A Personal vault can be restored with the master password + (Recovery or Passkey). The K1 file is only for Business vaults."></p>
     <div id="decrypt-status" class="status hidden"></div>
   </div>
 
@@ -216,10 +216,10 @@
   </div>
 
   <p class="sec-note"
-     data-ja="セキュリティ: real_MEK = HKDF(K1 ‖ K2)。 K1 は会社共通鍵、 K2 はあなた固有の鍵で、 あなた自身の 2-of-3 factor から導出されます。 K1 ファイル単体ではどの vault も復号できません — 攻撃者が K1 を入手しても、 各社員の Master / Passkey / Recovery のうち 2 つが別途必要です。 このツールは server / Arpass API を一切呼びません。"
-     data-en="Security: real_MEK = HKDF(K1 ‖ K2). K1 is the company-common key; K2 is yours alone, derived from your own 2-of-3 factors. The K1 file ALONE cannot decrypt any vault — an attacker holding K1 still needs 2 of each employee's own 3 factors (Master / Passkey / Recovery). This tool never calls the Arpass server or any /api endpoint."></p>
+     data-ja="セキュリティ: real_MEK = HKDF(K1 ‖ K2)。 K1 は会社共通鍵、 K2 はあなた固有の鍵で、 あなた自身の 2-of-3 factor から導出されます。 K1 ファイル単体ではどの vault も復号できません — 攻撃者が K1 を入手しても、 各社員のマスターパスワード / Passkey / Recovery のうち 2 つが別途必要です。 このツールは server / Arpass API を一切呼びません。"
+     data-en="Security: real_MEK = HKDF(K1 ‖ K2). K1 is the company-common key; K2 is yours alone, derived from your own 2-of-3 factors. The K1 file ALONE cannot decrypt any vault — an attacker holding K1 still needs 2 of each employee's own 3 factors (master password / Passkey / Recovery). This tool never calls the Arpass server or any /api endpoint."></p>
 </div>
 
-<script type="module" src="/lib/emergency-restore-main.js?v=e2ed245b"></script>
+<script type="module" src="/lib/emergency-restore-main.js?v=60a099b6"></script>
 </body>
 </html>

@@ -59,7 +59,7 @@ A list without a valid signature means the deployment did not come from the rele
 
 ---
 
-**Generated**: 2026-11-21T08:11:01.021Z
+**Generated**: 2026-11-21T16:08:54.602Z
 **Files**: 263
 
 | SHA-256 | Bytes | Path |
@@ -69,11 +69,11 @@ A list without a valid signature means the deployment did not come from the rele
 | `3f8beb570b36974b4562f475aa49a29b5b3525faaa65961358d16fd790eb7a9c` | 881 | `.well-known/assetlinks.json` |
 | `7ef3aeb3a59bb414267bc2983d1586bfce8ca7a94d4c61ccfde8e578e7eb14d3` | 215 | `.well-known/build-hashes-signers` |
 | `978fa78812d00a1b16159a21658da01a4a701454a4028089b2fd2ca3a7254582` | 505 | `.well-known/security.txt` |
-| `02bb4e4e82a068a4a81697219b9ffee6672e8d053fe10131d95c68323c8fdb96` | 214286 | `app.html` |
+| `05597046418cb4feec974d5df15fce2ced334b07f881ef756d4a221b94f4cd3a` | 214286 | `app.html` |
 | `414bacdb4b69cf837f3696b142ccffd64bb58441ac31f4596c72c7fd6b87ed70` | 6643 | `ar/download.html` |
 | `4d03cbea5c4d9f4f5a841094eec68167c827ff82b0f6b40483683dfd78544f8d` | 91753 | `ar/help.html` |
 | `9a02ee50665f9e266a174309eb6e763ac50ee30abfb7eb1b99da7935175d3dfd` | 100017 | `ar/index.html` |
-| `aaf579439d670f14fd0ea80805d3da6015f24070f96b2052c2688fd71a9a6ffa` | 14991 | `arpass-emergency-restore.html` |
+| `1dbcf113964258fc6b267a15db9de04b24374cd3514f22a1654a1f6d10a8d631` | 14991 | `arpass-emergency-restore.html` |
 | `1e852fb57a76a006193b3009c92f6b48d242ef50698f0ec217d336436c12e32e` | 66067 | `arpass-image.png` |
 | `578c43b2fcee11a4ea1ddc8f3ff0b3c19cb77d819f8eb49a271a5ab42d0bf80e` | 58254 | `arpass-image.webp` |
 | `f47c46f51fe6630f11e1287763f31092ced8c5642a53c822dcfc98535120817d` | 6322 | `de/download.html` |
@@ -201,23 +201,23 @@ A list without a valid signature means the deployment did not come from the rele
 | `473e43994df05b1fd0517cc91e30e38d4017c16cb7da81ff0c029fc9f4a763bf` | 7479 | `hi/download.html` |
 | `4f2508088340aec78164a090c6866066cea00ebb7c9af55224ef06d9c4f33d0d` | 120962 | `hi/help.html` |
 | `31e5bc4696855321da9cb2a7f2346d072dba5563e424caf016bca932d7f790bd` | 120555 | `hi/index.html` |
-| `b262597e154380954dfa37a2f6143b7b355db48d2a8effe99ce6c2b63177e018` | 366300 | `i18n/ar.json` |
-| `4888b37ea622e9fc62ac1d8f8788056d3a903f9bab1599047de2b218356ea411` | 310263 | `i18n/de.json` |
-| `5f1535bd687d0b6a9df4a05c6f76e5b6924545e5634eac20e84eb0e09f2d0ff2` | 272089 | `i18n/en.json` |
-| `7394152f0e33c4d0776085031ffa8e685946cea34510b2d54ec2ba7e56cfc802` | 297813 | `i18n/es.json` |
-| `a2c7626380ad626cd4120b2f6e71654b88532fe8889ea50601eb6362495da021` | 310986 | `i18n/fr.json` |
-| `7d3db8dbf1c6d92040e31dbc585a688d58e10fe3b88350fd9e59a09fc96b13e1` | 501042 | `i18n/hi.json` |
-| `0ceb4f5230a628921b34a7bb81f2602650add95ab97631182a9c4f251503e311` | 285396 | `i18n/id.json` |
-| `452ec3206bfc0f4c73383d5454b9804a730be5bbc27878d787aad30dbd8ddf50` | 296221 | `i18n/it.json` |
-| `70cdc4f64458151e6f908ec2dbd4214617da620823287c819bd3ce690e7443df` | 328280 | `i18n/ja.json` |
-| `b384576777c34f56b794b475206620295b1ffdd006dff64146862e9c0915deef` | 305273 | `i18n/ko.json` |
-| `90da83f78eedfacb7c7138c6d28efd85d412f35099b694bff5be714f20eb7212` | 293041 | `i18n/pt-BR.json` |
+| `5bad762530141efb135366a827a85568e982b2e21ccf5a96eb6094c3cf416f00` | 368569 | `i18n/ar.json` |
+| `41565122acddf5a2194cf70a89bca9441b9f9f149bc5e4a464169d463f6d682b` | 312254 | `i18n/de.json` |
+| `e3d9c55f047a59203675b0d4ebc2acac80a902292702877d578a42d8c828e162` | 273674 | `i18n/en.json` |
+| `778099d08ae1f02046792f4ab16b7d2120585edfbd7ed33066135be6836a367f` | 299573 | `i18n/es.json` |
+| `efcc6afd80e08bb943a01c1bd1addfdfeed209c64bf319608eedaf272bb307f1` | 312858 | `i18n/fr.json` |
+| `9618fcf5ab68ee63c44a47364d32dd13fee2af174d32b51194358843c2e11aa6` | 504387 | `i18n/hi.json` |
+| `256d0fd6b6872eac8befcd1c6416fbf0a3dd1134f6aedf66c09b5a755be45787` | 287149 | `i18n/id.json` |
+| `3eb039385b0f2987bfd163cbbfbbd28b11b50be542b4823068feb7150ab6c30b` | 297998 | `i18n/it.json` |
+| `fdf9a820c5798ca5cfdc67b7749d77adc2d67d9a76d8a065313568a83722e9e5` | 330228 | `i18n/ja.json` |
+| `b527004d193d5d728f21fc1392375761731b477fd665bff2403d6d0ab01cba9e` | 307111 | `i18n/ko.json` |
+| `dd84ccc6baaf4ca0ff5bbc6ef4be49b4ffda8ce5bb5ef2c486ae97a1832d3b6d` | 294833 | `i18n/pt-BR.json` |
 | `1ac7e524599d01e0150eb208a6ec9aff1c88f78c12df1119fab8e63dfa779579` | 5733 | `i18n/README.md` |
-| `1d6817cc8555a0519b44efc149d3eaa0e705acf734539545daa938129080b45b` | 423407 | `i18n/ru.json` |
-| `279c1fb6292248cb8580aba18716c3e58b4d9d38e6bd2d03f71cf047ce1b5399` | 293389 | `i18n/tr.json` |
-| `144c30908053de2c8e9c14f240fdb32a92659ef807c3c7861f8213cead32e885` | 318114 | `i18n/vi.json` |
-| `6d09959524822167364910b5cbad54c58f8464a79219d92dceffbbc0ccfede9d` | 262195 | `i18n/zh-CN.json` |
-| `f017dd4591e302bcd73c93ba4fb589c06386721d3b9b95e16f9bf7a4ca186932` | 262686 | `i18n/zh-TW.json` |
+| `60bb35df042c4da29086eb117882fabca6f8465947cb49a8f06c7fa450661226` | 426153 | `i18n/ru.json` |
+| `77f706ab0a612300207c691a3e801d164ecfa68624d0ad4acf13706537befee5` | 294991 | `i18n/tr.json` |
+| `bb4eb5d3342b1d7d7c1e968566f770040de82c0e03bfa0c944082cb774300c63` | 319833 | `i18n/vi.json` |
+| `3cac3d92b0c960ad31b2dde369934bd15d266c6affb5ede63e85b981f09b64d2` | 263811 | `i18n/zh-CN.json` |
+| `00e54be3fd21e297779ec19b631eecaa460c092e26ff66faa52f1bafc1223bca` | 264302 | `i18n/zh-TW.json` |
 | `aea87aec25c4698322f5a7ca7f43ca2070244ddddcc4c1ba3294de9d0635a183` | 356859 | `icon-1024.png` |
 | `97e38260b98141784e8a5a21971c0f97073a5805eedfb7c78affa5dd27ae1ee5` | 23939 | `icon-192.png` |
 | `5136b72cc1f12355947aacf4fd7a9d98fceae3ba5209210be5826b5399c5b2dd` | 122358 | `icon-512.png` |
@@ -233,20 +233,20 @@ A list without a valid signature means the deployment did not come from the rele
 | `c819ea4e9783c8f9560624990fd4f1aa1cc4a8b3990cd77e6a151aba1003a804` | 75554 | `ko/help.html` |
 | `a3433e2ca55c8f36438aa86435ecf58264836d8800d8d51da053cfba7b8341ad` | 92958 | `ko/index.html` |
 | `2493873ddaf0bc27cea901257d0448375f0da963843075e2daa3324e49e4fd5d` | 14880 | `lib/android-autofill-setup.js` |
-| `90793a79ef8132354f2f8ca61bde2edc17d36eb29be7686e923a5306b955007d` | 688909 | `lib/app-main.js` |
-| `20bb82322075053abbd9355d3006bcc730cbc3bdbdcf47d20af6f383ebdbe4e1` | 54684 | `lib/client-auth.js` |
+| `f77a04d86ee133af198d9e81fa47ef747e4f73b3e3532e281fbe2d8936dbdc7e` | 689839 | `lib/app-main.js` |
+| `957c4e77fc8aca948f8c57cb2b940f42b1ab4a6cbace2cd4804c54bbf0c13b3b` | 54684 | `lib/client-auth.js` |
 | `b99b7097f89f1978fdb158b005654286e66ba0734aad6f80fe0db9efa676843b` | 18046 | `lib/csv-import.js` |
 | `c8acdf1eeb7f28d7995889a62ed8541bfacae9df8a1b79c857305c953f6e683f` | 78868 | `lib/dicewords-ui.js` |
 | `2b44ba4654b9516804890899dbc0c996826715d9cd3980fb01470614c7c12a34` | 23833 | `lib/dicewords.js` |
 | `54b0d6fdeb01bb8bfb35285f8809fddae1b441bb8f269b97614d2dc45f0d6b67` | 626 | `lib/download-main.js` |
 | `d44eb2a8b45e132405ef9ed38fa8f697ab3b30a72bd90ce3b27049a54e558343` | 12100 | `lib/emergency-recover-purejs.js` |
-| `e2ed245b3693544d28a72d0e8602ab175bae4d5895ed75967ead51664ad6051c` | 46944 | `lib/emergency-restore-main.js` |
+| `60a099b6c3e6f42ab375ab4093c09a4eeef277196344bd643c5d9f1b9f3d6898` | 46944 | `lib/emergency-restore-main.js` |
 | `1a1f069ce210e29a8d7e3288ec70a1716c0d138ff0f61a2278f6b38b49b4c648` | 2657 | `lib/help-main.js` |
 | `e28daf5a58671268fc966355ba5c082dfafb1c932db361996bdaefd05d000e49` | 17941 | `lib/i18n.js` |
 | `ea255434dfdb2c5365493abe25715164300b0883c64b81601ef292588ce2a2f6` | 5748 | `lib/idb-cache.js` |
 | `2d299d83fcf0c8ba16df3a797d02a5fba286fd7066ea10a844f345b41ccb8312` | 5754 | `lib/image-compress.js` |
 | `5b9e18b45f7e4134253b1376f20d7fb2ebff07c339a2b9883114a9d9fa886ff2` | 2189 | `lib/index-main.js` |
-| `d713a5429233d4489a3edd9f795189b54229cc3f93e8435d41daebf11ec2a594` | 10097 | `lib/local-cache.js` |
+| `f4ad336ce0b8d385dc02ebce583d4bac2fbe9e32b4903066d81f5f91727db764` | 10097 | `lib/local-cache.js` |
 | `c632a26949e09216ea5d9f21aafac78f0ec6c551a2e8bde216f72251bb62352f` | 9940 | `lib/lp-pricing.js` |
 | `08f6235eee2b83d01cc9e419fb644d8ce7710ded5d21d210e802c7c3f3e4898b` | 12565 | `lib/ocr-vision.js` |
 | `519d40b5a7595b8dc6177f0fae3233b184933bf4fd019b8372d20dfe2e409574` | 7674 | `lib/passkey-followup-ui.js` |
@@ -254,18 +254,18 @@ A list without a valid signature means the deployment did not come from the rele
 | `2edd7410d86986f0658251500473e07cc5ba22cfe5bad6f40cc12c4fe38b24ee` | 659 | `lib/pay-cancel-main.js` |
 | `d5b80baa47b7993fe395a6752933e2f6364657054c88f9483928357cfdaf7fc3` | 1087 | `lib/pay-success-main.js` |
 | `890960c51e5a485fe4c1ba9f6b0b2dcbd93f8e162e64e9ce8575be2269f8ea71` | 3634 | `lib/pdf-to-image.js` |
-| `442f9cfdf07ce091d5d1565d8990bff50908df025c9d7b1a05aa5f28694f9d0b` | 5683 | `lib/pricing-main.js` |
-| `7762257ba6c0896c3f15beac10993d52c48c0b51b88d6034c2a3b2fb11a0d3b6` | 14371 | `lib/profiles.js` |
+| `79ccbddc603e7b52fd36a263d9a0d0d23a5cc4f1590045c27909c42caa06a519` | 5683 | `lib/pricing-main.js` |
+| `3b8088da57b88bbe910d7b1493aeed137a16840b4050223728614407bb4d5fd5` | 17027 | `lib/profiles.js` |
 | `310ff450ee8fc3bc7ac946987d4532ccc6c8d6d91184dee5e4097801f916ed13` | 10626 | `lib/pwa-install.js` |
 | `0a65c9a64b81cb945a445c5aa3e5e2a9e62383590a3059a2a151af5bdfd86cc7` | 14661 | `lib/qr.js` |
-| `e9e5715535fc675b4db932e63b64d517a3e125db655ce7d3e1019a9a239981f1` | 8196 | `lib/quick-unlock.js` |
+| `0d45771c4ab7291a467ff5af89571711044b3b0f46ba530d0a7265bb94fa6171` | 8196 | `lib/quick-unlock.js` |
 | `d76060e54630df3ab8cc037e7ff2f76cec15e5dfbcc188447ea7b7cbce936e5e` | 21867 | `lib/records-chunk.js` |
 | `52adceae7b6538f7c55d5e3f74199fe4baf8b27562a742f8894983197e65d7c8` | 243785 | `lib/rust-crypto/arpass_crypto_bg.wasm` |
 | `0b284f90859585f5d431bb76cd1f477fadb9ce5e5223565055fda04bd0ac2ab9` | 112104 | `lib/rust-crypto/arpass_crypto.js` |
 | `0700d8a98ce4cd75f7f51653ee0fc519b660d38d9e1d662bba64e6ae46aff04d` | 15267 | `lib/save-debounce.js` |
 | `907f5ce3bf5908037010821d9973e66ce607b62ab86a2cad3f1a1ea2147bfb28` | 663 | `lib/security-main.js` |
 | `3c789b7feb40a662640a5fe78e32e78f3acca61d3de339ed9ee374b7a3740fa4` | 14530 | `lib/totp.js` |
-| `985323e9555998f6218305e78c3ccfedb189e482a584414fc514511b96f94e09` | 441246 | `lib/vault-client.js` |
+| `6dd01be14fc71b6495a728201e965b1287fe92f9e03d52cba059172424120d51` | 448495 | `lib/vault-client.js` |
 | `0972c87ee82582f2e0760c0d34ce11c043baeda3e6658f306af735c184a6ec6f` | 177254 | `lib/vault-crypto.js` |
 | `bc40c8a15196236b2314db0856f72ca0b49980cd5413b8c852a7349f5fee0859` | 256885 | `lib/vendor/jsqr.js` |
 | `c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08` | 11358 | `lib/vendor/LICENSE-jsqr` |
@@ -301,7 +301,7 @@ A list without a valid signature means the deployment did not come from the rele
 | `9822e3ab29bee4f1690c49157ce2e66c2f652ad43404abb07b4cea32ccc8a24a` | 83577 | `og-card.png` |
 | `a0307310f3788643759c524e162b1e662d282c3c925abedc0285197aaa487523` | 1782 | `pay-cancel.html` |
 | `c5c4d08fdafaf7416dc0643a1d4754af99dd4938fd46c951089f69ddf1357378` | 2493 | `pay-success.html` |
-| `7223b6122709c5332adb2b797ced369a194c109b4b537656ac58d9eff657cfd1` | 8751 | `pricing.html` |
+| `7584801d0f09892d2e7715a840a7406aab21b0db7cf389903c3359f405156155` | 8751 | `pricing.html` |
 | `4884ede3f87492ef3e1beca81f64a75248b9446591181f89eef9171b1a9d2f17` | 28323 | `privacy.html` |
 | `2019d633684c2fbb2482b92ce08a39bd1f35d448100aba39ee3450c0f1899191` | 6146 | `pt-BR/download.html` |
 | `1d073758b2b81a96078006f96056c9a3f6d2d58dd73f5ddcc0d225a2d9c2e0c9` | 73363 | `pt-BR/help.html` |
@@ -312,7 +312,7 @@ A list without a valid signature means the deployment did not come from the rele
 | `cecb9dcb7d39b5849fe0227439a6fdd05ac58d9d868369366fdf9061d0a646a3` | 108755 | `ru/index.html` |
 | `32787760776d3417ed68d69b1c91bac499ce3236bc53b14e1a844e76270bb3c3` | 31810 | `security.html` |
 | `7d442b6357bcf026f66e112025e912f79d98b3302690e39e4455e5c91cc4232e` | 249314 | `sitemap.xml` |
-| `51837be51899d076a6887272aab6e2f159d345999fa5adaaaa8dc39de8d58d2b` | 7427 | `sw.js` |
+| `5570aad8a7b9f135c220273935850ac8dbaf5b933ffb6b135b49c3bf650b3e4c` | 7427 | `sw.js` |
 | `33f6731adcb76de32e27d75df1cf954b32cc062b8ef411fb896553bfd8feb0ad` | 19037 | `terms.html` |
 | `ed8d9d2782dabb39f15fafe78789507c6e60067f2103d0b0ee58a532b3b4d193` | 12930 | `tokushoho.html` |
 | `ebe9b8e778eb0a447c4cc495845a7604e690302b40f1d052ff4e3f770cf9dc5e` | 6290 | `tr/download.html` |
