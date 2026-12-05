@@ -59,7 +59,7 @@ A list without a valid signature means the deployment did not come from the rele
 
 ---
 
-**Generated**: 2026-11-23T00:36:49.673Z
+**Generated**: 2026-11-23T03:51:24.425Z
 **Files**: 264
 
 | SHA-256 | Bytes | Path |
@@ -69,11 +69,11 @@ A list without a valid signature means the deployment did not come from the rele
 | `3f8beb570b36974b4562f475aa49a29b5b3525faaa65961358d16fd790eb7a9c` | 881 | `.well-known/assetlinks.json` |
 | `7ef3aeb3a59bb414267bc2983d1586bfce8ca7a94d4c61ccfde8e578e7eb14d3` | 215 | `.well-known/build-hashes-signers` |
 | `978fa78812d00a1b16159a21658da01a4a701454a4028089b2fd2ca3a7254582` | 505 | `.well-known/security.txt` |
-| `02553e440dd5b7214d493bceba1a069ff9f30b3444d60e40711add7d7aad38a1` | 232135 | `app.html` |
+| `71f155fa70dbf0e5db0f9c268e5f293efef1e7c1480c60cf29e6602459809571` | 233591 | `app.html` |
 | `414bacdb4b69cf837f3696b142ccffd64bb58441ac31f4596c72c7fd6b87ed70` | 6643 | `ar/download.html` |
 | `94781a04f4960050314d710803927e36a57884d77372902c46bcd91a1784a3c4` | 93031 | `ar/help.html` |
 | `03ad205f651ba1dc56ef2d87e9f0f35d4d2b5784b373fd00a637144ea3c40e8c` | 100017 | `ar/index.html` |
-| `c19fc7bf35b1c3f86b31c6426c5b9f8a784f285f051832305dd987b5565a9be7` | 15184 | `arpass-emergency-restore.html` |
+| `8165dae223c8c3ee58f917f6bc2c572467e395f072a9bc0b8fffef0b96580178` | 15184 | `arpass-emergency-restore.html` |
 | `1e852fb57a76a006193b3009c92f6b48d242ef50698f0ec217d336436c12e32e` | 66067 | `arpass-image.png` |
 | `578c43b2fcee11a4ea1ddc8f3ff0b3c19cb77d819f8eb49a271a5ab42d0bf80e` | 58254 | `arpass-image.webp` |
 | `f47c46f51fe6630f11e1287763f31092ced8c5642a53c822dcfc98535120817d` | 6322 | `de/download.html` |
@@ -201,23 +201,23 @@ A list without a valid signature means the deployment did not come from the rele
 | `473e43994df05b1fd0517cc91e30e38d4017c16cb7da81ff0c029fc9f4a763bf` | 7479 | `hi/download.html` |
 | `c0af74fd643b6d98d52b441cdacac6d5a47482604d96c61194b01131bc4049d0` | 123456 | `hi/help.html` |
 | `15f9e4131aa062fbe9d12f4de8a408e1aec21033ffcbee22b05ed3c19821b45c` | 120555 | `hi/index.html` |
-| `eb723e59dbe63a22e7addc288a36256eaebf1710753dc99abf463e07e1a1ff2f` | 388067 | `i18n/ar.json` |
-| `66c61696d37f58e0696e0c11ea26c691f9b8cd12ed85b41d7e35e56df913ea6d` | 327545 | `i18n/de.json` |
-| `f9cb446c06b3a4b2d0dc47d3d04c9c7210989a16016a0855966976a1bf928411` | 289087 | `i18n/en.json` |
-| `941c53d0ec77153b871ce1eb72f787ed65bc321cb59488dd48bfb48cb3df605d` | 314218 | `i18n/es.json` |
-| `6fb3f0183e3b11e6b6d3486db2467a4d44ae78f2faaf42a83d5adcf8b5437430` | 328575 | `i18n/fr.json` |
-| `b23c8e0060e47b684fdcce2cf74df35009538fe341490d74d4931ee90d047d50` | 533027 | `i18n/hi.json` |
-| `17a50538997fe37af21e682d8fe7b8e72bec2a3efe19e683494368d15f7bed54` | 301359 | `i18n/id.json` |
-| `9357b818b0e88758e5c3e34ebc5f2df8da605b3c575209bf46bad93239a0723a` | 312894 | `i18n/it.json` |
-| `d647e6390d30f39ccf6f2428561ff57bd1bc920c846d47681f07150dd0a0b158` | 348830 | `i18n/ja.json` |
-| `43360a6231aebfbe318e05184cb87662c303b08d51762f237ba9b68488ee1ee5` | 325403 | `i18n/ko.json` |
-| `c9089b886c8f93074af75800ba9171513aafcd236f91f72f48c4d0f8aa05b3a0` | 308672 | `i18n/pt-BR.json` |
+| `59f3bf2c8e450a49aa84706c5e28ff7896e77a14707ac843f97dd3fbe7a58209` | 390904 | `i18n/ar.json` |
+| `22e072d5707169adcf020049b25bb9f3aa1e80212bf37b1066ddb7ab33b384ca` | 329770 | `i18n/de.json` |
+| `4f57374d9f91c648a1f2df64f8d90950c6671875748647d258ee150c581a643d` | 291015 | `i18n/en.json` |
+| `f9248fad13c95f3394589c9315ff428fb292f6b2c145e80ae06cc8fb7894e897` | 316390 | `i18n/es.json` |
+| `21746e2ffa03d614e05d04c5603540c494420aa3c7ab23fd4f50dbc485a5770f` | 330904 | `i18n/fr.json` |
+| `c68955d334c0663c8ae95c7d2e5b77e237d424ed5efcf280e3ea8650a152948f` | 536997 | `i18n/hi.json` |
+| `b38c2db5b798c64e36cc1762643ddf0e4ed2a329fe3988ae31c7c73e94c4d6fb` | 303390 | `i18n/id.json` |
+| `39f8c0d712075e5fa71b4851bbca04dc50a21aac67b154931a3f62965739757e` | 315029 | `i18n/it.json` |
+| `ba2faea062e21be89fc3c14c33881595ba7ad1c27648112bd15c306a7e3cabec` | 350995 | `i18n/ja.json` |
+| `f704ad005060b5cda267942a672f23147627fd38720a94826285f98f7a366b34` | 327456 | `i18n/ko.json` |
+| `c73fe9e5bd1f2cea5a99e193bed32345d11188e26f2fc9d275fd717a9ff14e6b` | 310775 | `i18n/pt-BR.json` |
 | `1ac7e524599d01e0150eb208a6ec9aff1c88f78c12df1119fab8e63dfa779579` | 5733 | `i18n/README.md` |
-| `37cfbbc91a4d1d5cb62a04b75e2758b3f0e3fe069c66167e410e7bbaac5d85dc` | 447240 | `i18n/ru.json` |
-| `255f8e04800891619e138ff027cf19e771415147e47cb1720100a5ceac2bbbc6` | 308595 | `i18n/tr.json` |
-| `1ed0828c04e1e4ad2cd3a7e5d29612b380f84bb1a5f51f62141ed16d7f2a558b` | 335935 | `i18n/vi.json` |
-| `dbda6f98bb3a9abd9b11a04c7afc9d529931bcb19b7ac2821ff7ea2e21c90533` | 275770 | `i18n/zh-CN.json` |
-| `e96c5f0641a9b3d88e0d729e8cea3f4c54a531b719125ffdfc6e9e745d8ed8a8` | 276331 | `i18n/zh-TW.json` |
+| `d3cdd62a6f6fe04c9f72c4602eb57a58be310f9e880edf4fc36e867370ce27dd` | 450526 | `i18n/ru.json` |
+| `e19c14755805eeea94ad043d97c3581a41f736da0a5093808f1b8937ad20dd93` | 310568 | `i18n/tr.json` |
+| `a84471b385200a659593c0fe2d37592ca6fb81453fd8b79432971855dc36f2c2` | 338132 | `i18n/vi.json` |
+| `b421fb9e9c155f4ec06a4f197dbd55a00df5b4ef2483a5d6cc1b86484d781f28` | 277492 | `i18n/zh-CN.json` |
+| `ee7bfb1f83b593f0f1ae8dde0855974e19ec956efeeeea97f8dc48c8aae7b722` | 278051 | `i18n/zh-TW.json` |
 | `aea87aec25c4698322f5a7ca7f43ca2070244ddddcc4c1ba3294de9d0635a183` | 356859 | `icon-1024.png` |
 | `97e38260b98141784e8a5a21971c0f97073a5805eedfb7c78affa5dd27ae1ee5` | 23939 | `icon-192.png` |
 | `5136b72cc1f12355947aacf4fd7a9d98fceae3ba5209210be5826b5399c5b2dd` | 122358 | `icon-512.png` |
@@ -233,14 +233,14 @@ A list without a valid signature means the deployment did not come from the rele
 | `a00fa95af5314e0df545074d3f7538489b3dff9721c147ecca73e19d19487399` | 77228 | `ko/help.html` |
 | `2c5e321f7edf9e5c6d58b5f5b6ad06e6a1f909c6790c3b2fb6ea2a3b199700ad` | 92971 | `ko/index.html` |
 | `2493873ddaf0bc27cea901257d0448375f0da963843075e2daa3324e49e4fd5d` | 14880 | `lib/android-autofill-setup.js` |
-| `06a070f826536031ada0ad595b86639d55774985ef487ec793c271729be1bd93` | 713045 | `lib/app-main.js` |
+| `9aa0cb01572ab6fa97e4b81286789375653377ce56ac7ef03f3bb7976015e6bb` | 719158 | `lib/app-main.js` |
 | `957c4e77fc8aca948f8c57cb2b940f42b1ab4a6cbace2cd4804c54bbf0c13b3b` | 54684 | `lib/client-auth.js` |
 | `b99b7097f89f1978fdb158b005654286e66ba0734aad6f80fe0db9efa676843b` | 18046 | `lib/csv-import.js` |
 | `6bbd8b3f428bfbb91e899cf1bda8a4d5e199df353ec5133cddd8ec303ff19b04` | 79043 | `lib/dicewords-ui.js` |
 | `2b44ba4654b9516804890899dbc0c996826715d9cd3980fb01470614c7c12a34` | 23833 | `lib/dicewords.js` |
 | `54b0d6fdeb01bb8bfb35285f8809fddae1b441bb8f269b97614d2dc45f0d6b67` | 626 | `lib/download-main.js` |
 | `d44eb2a8b45e132405ef9ed38fa8f697ab3b30a72bd90ce3b27049a54e558343` | 12100 | `lib/emergency-recover-purejs.js` |
-| `06ae33dd853f79e99934039792bef0f72d9e0ceeb0c0a568cf5259ad77494913` | 47013 | `lib/emergency-restore-main.js` |
+| `87a1d6a307a6630d0a0ac68c2ea9ee83eaf7d11c46b7a4ae2b348f0cc9cbbd1d` | 47013 | `lib/emergency-restore-main.js` |
 | `1a1f069ce210e29a8d7e3288ec70a1716c0d138ff0f61a2278f6b38b49b4c648` | 2657 | `lib/help-main.js` |
 | `e28daf5a58671268fc966355ba5c082dfafb1c932db361996bdaefd05d000e49` | 17941 | `lib/i18n.js` |
 | `ea255434dfdb2c5365493abe25715164300b0883c64b81601ef292588ce2a2f6` | 5748 | `lib/idb-cache.js` |
@@ -265,8 +265,8 @@ A list without a valid signature means the deployment did not come from the rele
 | `0700d8a98ce4cd75f7f51653ee0fc519b660d38d9e1d662bba64e6ae46aff04d` | 15267 | `lib/save-debounce.js` |
 | `907f5ce3bf5908037010821d9973e66ce607b62ab86a2cad3f1a1ea2147bfb28` | 663 | `lib/security-main.js` |
 | `3c789b7feb40a662640a5fe78e32e78f3acca61d3de339ed9ee374b7a3740fa4` | 14530 | `lib/totp.js` |
-| `c83fc487b60e7276e330785e56d19f5307b81cdc6c5bd4e96f2df57340979324` | 7595 | `lib/unlock-have.js` |
-| `85a0cc46aa25df9b75bbf3a6a60a24dc6a4d227019a4209fdd9d2a7c5bee24e6` | 449599 | `lib/vault-client.js` |
+| `b70083db3a2c9cd0e1ddce439f5637dbfb5e7cd626a97e7382543397ad51bea9` | 8239 | `lib/unlock-have.js` |
+| `3b3410427e0f531ede9a51a0fe4efb5d9bb60cccf493b68a2c5e417d5f61a55b` | 456131 | `lib/vault-client.js` |
 | `0972c87ee82582f2e0760c0d34ce11c043baeda3e6658f306af735c184a6ec6f` | 177254 | `lib/vault-crypto.js` |
 | `bc40c8a15196236b2314db0856f72ca0b49980cd5413b8c852a7349f5fee0859` | 256885 | `lib/vendor/jsqr.js` |
 | `c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08` | 11358 | `lib/vendor/LICENSE-jsqr` |
@@ -313,7 +313,7 @@ A list without a valid signature means the deployment did not come from the rele
 | `d0e6ab88ec7ec3ef3163b65329e401dfaf69f53427e39d5ed7c7097363a909ba` | 108755 | `ru/index.html` |
 | `74ced32199fc43cee7936d89a2e41872c3269f130e2477cfcd22ff253d5bf31a` | 31855 | `security.html` |
 | `7d442b6357bcf026f66e112025e912f79d98b3302690e39e4455e5c91cc4232e` | 249314 | `sitemap.xml` |
-| `e4bcee0342eb887564080204958daebd96fe2eebe6a5397837d450c1b33e49cd` | 7427 | `sw.js` |
+| `408134547f55473eca94d62bd8e87440ca4656e887f785b3dcd5f5dbb4d06c27` | 7427 | `sw.js` |
 | `33f6731adcb76de32e27d75df1cf954b32cc062b8ef411fb896553bfd8feb0ad` | 19037 | `terms.html` |
 | `ed8d9d2782dabb39f15fafe78789507c6e60067f2103d0b0ee58a532b3b4d193` | 12930 | `tokushoho.html` |
 | `ebe9b8e778eb0a447c4cc495845a7604e690302b40f1d052ff4e3f770cf9dc5e` | 6290 | `tr/download.html` |
