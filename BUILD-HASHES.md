@@ -59,8 +59,8 @@ A list without a valid signature means the deployment did not come from the rele
 
 ---
 
-**Generated**: 2026-11-23T03:51:24.425Z
-**Files**: 264
+**Generated**: 2026-12-05T05:49:17.263Z
+**Files**: 267
 
 | SHA-256 | Bytes | Path |
 |---|---|---|
@@ -69,7 +69,7 @@ A list without a valid signature means the deployment did not come from the rele
 | `3f8beb570b36974b4562f475aa49a29b5b3525faaa65961358d16fd790eb7a9c` | 881 | `.well-known/assetlinks.json` |
 | `7ef3aeb3a59bb414267bc2983d1586bfce8ca7a94d4c61ccfde8e578e7eb14d3` | 215 | `.well-known/build-hashes-signers` |
 | `978fa78812d00a1b16159a21658da01a4a701454a4028089b2fd2ca3a7254582` | 505 | `.well-known/security.txt` |
-| `71f155fa70dbf0e5db0f9c268e5f293efef1e7c1480c60cf29e6602459809571` | 233591 | `app.html` |
+| `ede80a9a242111e95d51cff20b0064db89779d6e6a06e9d9511bb8a4dd42c9bc` | 233874 | `app.html` |
 | `414bacdb4b69cf837f3696b142ccffd64bb58441ac31f4596c72c7fd6b87ed70` | 6643 | `ar/download.html` |
 | `94781a04f4960050314d710803927e36a57884d77372902c46bcd91a1784a3c4` | 93031 | `ar/help.html` |
 | `03ad205f651ba1dc56ef2d87e9f0f35d4d2b5784b373fd00a637144ea3c40e8c` | 100017 | `ar/index.html` |
@@ -94,9 +94,9 @@ A list without a valid signature means the deployment did not come from the rele
 | `29b6f1bf523308b9a80a1f8b6d3a1c457293f28c0ff8333e0dfe3802abc146ad` | 6171 | `es/download.html` |
 | `b5472832eba11892dfce3b1f46baeaf745d69861da126e71c093a550204b398b` | 75686 | `es/help.html` |
 | `4edb8aad9a90be2b733ce7e0004964c6c772bbf6e166cc41982d0bc018291733` | 91933 | `es/index.html` |
-| `ebaa0b820a097106fe6cefd3c56b46187d051f7ddc13efbc75ba7dc781b988df` | 625 | `favicon-16.png` |
-| `bb52ebe86d04fca009d38d88da2366f3e3eba013b926c0c6f9b8fa5094471a03` | 1637 | `favicon-32.png` |
-| `c52ba1a98f447fb79168d3b5b6c60f2f892056fe02897eb207808e8ff0b3c240` | 15342 | `favicon.ico` |
+| `057c6a0e9e91c0dea36007e5d77c58ed6d455f9043be2ad8fe757732a03a2fcb` | 919 | `favicon-16.png` |
+| `7b5aa519e358f2e3c50c6f1c6851728384deccea32beaa7e41588d62dbdd05ea` | 2622 | `favicon-32.png` |
+| `6ec7268d5c880a16e058ba6b5a7c1d13a57f92a617ff3886a47d76bed2c88714` | 8673 | `favicon.ico` |
 | `8a4e6badc50ad4e203e14b396827a8723a9740412ffeb3e9d9bdd037fcbd35af` | 6365 | `fr/download.html` |
 | `ec9f4ee4683a3b51d2f4f2786010c2eb8625fd378854d56d1386d13521b1eff2` | 79069 | `fr/help.html` |
 | `a31d70f9c2b42f879bb29c525d2d6e3ef94ae1ade646d1a2ea02c0b0af4307fb` | 94044 | `fr/index.html` |
@@ -218,12 +218,15 @@ A list without a valid signature means the deployment did not come from the rele
 | `a84471b385200a659593c0fe2d37592ca6fb81453fd8b79432971855dc36f2c2` | 338132 | `i18n/vi.json` |
 | `b421fb9e9c155f4ec06a4f197dbd55a00df5b4ef2483a5d6cc1b86484d781f28` | 277492 | `i18n/zh-CN.json` |
 | `ee7bfb1f83b593f0f1ae8dde0855974e19ec956efeeeea97f8dc48c8aae7b722` | 278051 | `i18n/zh-TW.json` |
-| `aea87aec25c4698322f5a7ca7f43ca2070244ddddcc4c1ba3294de9d0635a183` | 356859 | `icon-1024.png` |
-| `97e38260b98141784e8a5a21971c0f97073a5805eedfb7c78affa5dd27ae1ee5` | 23939 | `icon-192.png` |
-| `5136b72cc1f12355947aacf4fd7a9d98fceae3ba5209210be5826b5399c5b2dd` | 122358 | `icon-512.png` |
+| `3b6ebd274fb5e626bcdcffd2a2b3b54553762ab3db649ea4763d03871103c1f9` | 802507 | `icon-1024.png` |
+| `811d131aef14dd518b76f29ec17e251ab3be7fa83b22eb22d03e6367698cd218` | 43138 | `icon-192.png` |
+| `d831b6b3f1de1b59cbd69850f49d3a510969587bbfb6bebe6a4a820b8754fdd6` | 237413 | `icon-512.png` |
+| `384d98b1e2e8de3ada02d5266ae3e39f9c47016e8b7a59f3846a88dde1fab8ee` | 39310 | `icon-maskable-192.png` |
+| `8a7e1228b8f1290433f447dc20864ba3fdea26dd1236d38d96213e632bcc9fad` | 220761 | `icon-maskable-512.png` |
 | `a31dc49b53cd022f7b81f5507d0884ebd63b45cb29b9abb482bc31f929b2eaf4` | 6081 | `id/download.html` |
 | `c5d9950534ed989e76458d77484d80acabacf7abd3212c50af7d0d0b2b0d7501` | 72746 | `id/help.html` |
 | `fa110c02af6fe2f690990d8cff7fc99cc98839a4ec6ce41c695406adffa6c84c` | 90674 | `id/index.html` |
+| `68f44fad63251aaa989e95c7fca3257ecbe6a1b82bfd69d4e83a158e0e922981` | 65334 | `img/arpass-mark.png` |
 | `cb2fcd992f534f15f835528b34b839706369e7c0ce855af1d21c9077ac22ecea` | 13617 | `img/lock-icon-gold.png` |
 | `53a1bb7f91edd2e08f50eb2c7e0a55c6ed95760a80595e0b8e46e81714ec1e47` | 98166 | `index.html` |
 | `3577082dc5179414ed3764d621f323026544c761f2b7fe79e441bb33b3cdce5d` | 6163 | `it/download.html` |
@@ -233,7 +236,7 @@ A list without a valid signature means the deployment did not come from the rele
 | `a00fa95af5314e0df545074d3f7538489b3dff9721c147ecca73e19d19487399` | 77228 | `ko/help.html` |
 | `2c5e321f7edf9e5c6d58b5f5b6ad06e6a1f909c6790c3b2fb6ea2a3b199700ad` | 92971 | `ko/index.html` |
 | `2493873ddaf0bc27cea901257d0448375f0da963843075e2daa3324e49e4fd5d` | 14880 | `lib/android-autofill-setup.js` |
-| `9aa0cb01572ab6fa97e4b81286789375653377ce56ac7ef03f3bb7976015e6bb` | 719158 | `lib/app-main.js` |
+| `40c19b298f6b6173e14de7b3bd0a6dedb56189590e712c80c9863e5557e12b35` | 719454 | `lib/app-main.js` |
 | `957c4e77fc8aca948f8c57cb2b940f42b1ab4a6cbace2cd4804c54bbf0c13b3b` | 54684 | `lib/client-auth.js` |
 | `b99b7097f89f1978fdb158b005654286e66ba0734aad6f80fe0db9efa676843b` | 18046 | `lib/csv-import.js` |
 | `6bbd8b3f428bfbb91e899cf1bda8a4d5e199df353ec5133cddd8ec303ff19b04` | 79043 | `lib/dicewords-ui.js` |
@@ -295,11 +298,11 @@ A list without a valid signature means the deployment did not come from the rele
 | `1ed284299b82b04e4568b65722a56b75645a613dd5fa93cd029504b23e90bb5b` | 94453 | `lib/wordlist/zh.json` |
 | `dcdc26553d3a34270818f51d550c9bdbfbf28b2677acb37dce02e8cb7485ff68` | 4565 | `login/en.html` |
 | `35f190bae4b1ca1d6ac3b93030e07a7b57d623ebfe0291fc984f6cd1a5da2c08` | 4857 | `login/ja.html` |
-| `b69a59d3b42af0c03e8951a872c2085b23fcf76728a9f1b21c50b595a1f43ceb` | 805 | `manifest.webmanifest` |
+| `ca48e1bf3af431f4db01c61ed71ae4fca486a5783b07bc22a563072c6c4dd91d` | 1053 | `manifest.webmanifest` |
 | `aebe74828186038610ba39deff04c40351898037edab875197300a4fac2e0923` | 12249378 | `media/arpass-intro-en.mp4` |
 | `2864dbe81a5ddc72bd8bcabf7de7610148e3e40800be42169d9e978a254b3f6b` | 95306 | `media/arpass-intro-poster.jpg` |
 | `ba95cad5a674dd073dbf2994c322b45a62afccbe1e324b151e59224dec32a352` | 12646967 | `media/arpass-intro.mp4` |
-| `9822e3ab29bee4f1690c49157ce2e66c2f652ad43404abb07b4cea32ccc8a24a` | 83577 | `og-card.png` |
+| `93c9a4705532e61f864a525970c08951e4fa637be86b12a4f5e6c9e22147657e` | 164700 | `og-card.png` |
 | `a0307310f3788643759c524e162b1e662d282c3c925abedc0285197aaa487523` | 1782 | `pay-cancel.html` |
 | `c5c4d08fdafaf7416dc0643a1d4754af99dd4938fd46c951089f69ddf1357378` | 2493 | `pay-success.html` |
 | `7584801d0f09892d2e7715a840a7406aab21b0db7cf389903c3359f405156155` | 8751 | `pricing.html` |
@@ -313,7 +316,7 @@ A list without a valid signature means the deployment did not come from the rele
 | `d0e6ab88ec7ec3ef3163b65329e401dfaf69f53427e39d5ed7c7097363a909ba` | 108755 | `ru/index.html` |
 | `74ced32199fc43cee7936d89a2e41872c3269f130e2477cfcd22ff253d5bf31a` | 31855 | `security.html` |
 | `7d442b6357bcf026f66e112025e912f79d98b3302690e39e4455e5c91cc4232e` | 249314 | `sitemap.xml` |
-| `408134547f55473eca94d62bd8e87440ca4656e887f785b3dcd5f5dbb4d06c27` | 7427 | `sw.js` |
+| `34445ff71b327aac59d0662332d519f2d78dab699e15bbb32d6ef24be581dd1a` | 7427 | `sw.js` |
 | `33f6731adcb76de32e27d75df1cf954b32cc062b8ef411fb896553bfd8feb0ad` | 19037 | `terms.html` |
 | `ed8d9d2782dabb39f15fafe78789507c6e60067f2103d0b0ee58a532b3b4d193` | 12930 | `tokushoho.html` |
 | `ebe9b8e778eb0a447c4cc495845a7604e690302b40f1d052ff4e3f770cf9dc5e` | 6290 | `tr/download.html` |
