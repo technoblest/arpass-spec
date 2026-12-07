@@ -59,7 +59,7 @@ A list without a valid signature means the deployment did not come from the rele
 
 ---
 
-**Generated**: 2026-12-05T05:49:17.263Z
+**Generated**: 2026-12-06T23:13:56.928Z
 **Files**: 267
 
 | SHA-256 | Bytes | Path |
@@ -69,7 +69,7 @@ A list without a valid signature means the deployment did not come from the rele
 | `3f8beb570b36974b4562f475aa49a29b5b3525faaa65961358d16fd790eb7a9c` | 881 | `.well-known/assetlinks.json` |
 | `7ef3aeb3a59bb414267bc2983d1586bfce8ca7a94d4c61ccfde8e578e7eb14d3` | 215 | `.well-known/build-hashes-signers` |
 | `978fa78812d00a1b16159a21658da01a4a701454a4028089b2fd2ca3a7254582` | 505 | `.well-known/security.txt` |
-| `ede80a9a242111e95d51cff20b0064db89779d6e6a06e9d9511bb8a4dd42c9bc` | 233874 | `app.html` |
+| `1cba2ca0f25f18810bdd57c43da59653cca2adf82805fef92d2276c247d5b846` | 238081 | `app.html` |
 | `414bacdb4b69cf837f3696b142ccffd64bb58441ac31f4596c72c7fd6b87ed70` | 6643 | `ar/download.html` |
 | `94781a04f4960050314d710803927e36a57884d77372902c46bcd91a1784a3c4` | 93031 | `ar/help.html` |
 | `03ad205f651ba1dc56ef2d87e9f0f35d4d2b5784b373fd00a637144ea3c40e8c` | 100017 | `ar/index.html` |
@@ -201,23 +201,23 @@ A list without a valid signature means the deployment did not come from the rele
 | `473e43994df05b1fd0517cc91e30e38d4017c16cb7da81ff0c029fc9f4a763bf` | 7479 | `hi/download.html` |
 | `c0af74fd643b6d98d52b441cdacac6d5a47482604d96c61194b01131bc4049d0` | 123456 | `hi/help.html` |
 | `15f9e4131aa062fbe9d12f4de8a408e1aec21033ffcbee22b05ed3c19821b45c` | 120555 | `hi/index.html` |
-| `59f3bf2c8e450a49aa84706c5e28ff7896e77a14707ac843f97dd3fbe7a58209` | 390904 | `i18n/ar.json` |
-| `22e072d5707169adcf020049b25bb9f3aa1e80212bf37b1066ddb7ab33b384ca` | 329770 | `i18n/de.json` |
-| `4f57374d9f91c648a1f2df64f8d90950c6671875748647d258ee150c581a643d` | 291015 | `i18n/en.json` |
-| `f9248fad13c95f3394589c9315ff428fb292f6b2c145e80ae06cc8fb7894e897` | 316390 | `i18n/es.json` |
-| `21746e2ffa03d614e05d04c5603540c494420aa3c7ab23fd4f50dbc485a5770f` | 330904 | `i18n/fr.json` |
-| `c68955d334c0663c8ae95c7d2e5b77e237d424ed5efcf280e3ea8650a152948f` | 536997 | `i18n/hi.json` |
-| `b38c2db5b798c64e36cc1762643ddf0e4ed2a329fe3988ae31c7c73e94c4d6fb` | 303390 | `i18n/id.json` |
-| `39f8c0d712075e5fa71b4851bbca04dc50a21aac67b154931a3f62965739757e` | 315029 | `i18n/it.json` |
-| `ba2faea062e21be89fc3c14c33881595ba7ad1c27648112bd15c306a7e3cabec` | 350995 | `i18n/ja.json` |
-| `f704ad005060b5cda267942a672f23147627fd38720a94826285f98f7a366b34` | 327456 | `i18n/ko.json` |
-| `c73fe9e5bd1f2cea5a99e193bed32345d11188e26f2fc9d275fd717a9ff14e6b` | 310775 | `i18n/pt-BR.json` |
+| `64cb9e1ccb90bc2d0f3eac3236536b184bb98eb6301921232d0765f53aa9c2e1` | 391169 | `i18n/ar.json` |
+| `14c7918d3b0bf485f7a3e852570d39fce0058cb1bf2a8e09a7ec2ed7240e332f` | 330004 | `i18n/de.json` |
+| `75d3ea570e0f3303b90ae6f884b6578eb5cf78e05a57fc39ab6d119668dcdda3` | 291240 | `i18n/en.json` |
+| `dd0aeed52b1012b82e8e4a9a2e2065d3beeb1e0726764ff9f6215d43f12dec59` | 316636 | `i18n/es.json` |
+| `8144520cc8249c62f4664afec5a288e1b2762767c3bc087a69eef281b8bbb0fc` | 331145 | `i18n/fr.json` |
+| `bd8c16bf4dffc9eb52f71f10b4dd947dcde6fc1f8c1b2ee9d5155f16982f07e0` | 537424 | `i18n/hi.json` |
+| `69a392c46898b31030b1b438568c9fc331056726d955b7ef09a0289934aba637` | 303642 | `i18n/id.json` |
+| `9d952f596ce228e32f88ef1c61da6a9f607fef4dbab929a86e771ec71e8ea39d` | 315268 | `i18n/it.json` |
+| `051541ac476e9b96909e17a51df72b0abcaef1a6af739b41cc76b1f03e2e1e9e` | 351282 | `i18n/ja.json` |
+| `98e8c73bd2fa36d35a0e71356d17e09fdd2368013861a2ceac6f87f8207d4c11` | 327746 | `i18n/ko.json` |
+| `86d4dfa85d20da569cd53a8ef449ca85acb3c8530c2ac8ce4673fa9436c82821` | 311016 | `i18n/pt-BR.json` |
 | `1ac7e524599d01e0150eb208a6ec9aff1c88f78c12df1119fab8e63dfa779579` | 5733 | `i18n/README.md` |
-| `d3cdd62a6f6fe04c9f72c4602eb57a58be310f9e880edf4fc36e867370ce27dd` | 450526 | `i18n/ru.json` |
-| `e19c14755805eeea94ad043d97c3581a41f736da0a5093808f1b8937ad20dd93` | 310568 | `i18n/tr.json` |
-| `a84471b385200a659593c0fe2d37592ca6fb81453fd8b79432971855dc36f2c2` | 338132 | `i18n/vi.json` |
-| `b421fb9e9c155f4ec06a4f197dbd55a00df5b4ef2483a5d6cc1b86484d781f28` | 277492 | `i18n/zh-CN.json` |
-| `ee7bfb1f83b593f0f1ae8dde0855974e19ec956efeeeea97f8dc48c8aae7b722` | 278051 | `i18n/zh-TW.json` |
+| `ae957113aeb409219c7a999b1f165a5b88b2243d5ed45b057bc72d13b0f58c77` | 450822 | `i18n/ru.json` |
+| `d301c0dc3de1e7a07aac0ae581fc0147aff1ef010c2591a449a24c8e87ce2244` | 310848 | `i18n/tr.json` |
+| `2c55ec06ee7e50d1d7627f15a48df5317bbcf5fc6e05dce29a036765588b9ef6` | 338406 | `i18n/vi.json` |
+| `8a8b7b83fd4fd8230d4a1c0ae9d598bf28106b526763692643c0ff009948833b` | 277730 | `i18n/zh-CN.json` |
+| `65efd48fab04b64d51540bc52266d25e3ef4210cddc0d11146cc44457f868a32` | 278289 | `i18n/zh-TW.json` |
 | `3b6ebd274fb5e626bcdcffd2a2b3b54553762ab3db649ea4763d03871103c1f9` | 802507 | `icon-1024.png` |
 | `811d131aef14dd518b76f29ec17e251ab3be7fa83b22eb22d03e6367698cd218` | 43138 | `icon-192.png` |
 | `d831b6b3f1de1b59cbd69850f49d3a510969587bbfb6bebe6a4a820b8754fdd6` | 237413 | `icon-512.png` |
@@ -236,7 +236,7 @@ A list without a valid signature means the deployment did not come from the rele
 | `a00fa95af5314e0df545074d3f7538489b3dff9721c147ecca73e19d19487399` | 77228 | `ko/help.html` |
 | `2c5e321f7edf9e5c6d58b5f5b6ad06e6a1f909c6790c3b2fb6ea2a3b199700ad` | 92971 | `ko/index.html` |
 | `2493873ddaf0bc27cea901257d0448375f0da963843075e2daa3324e49e4fd5d` | 14880 | `lib/android-autofill-setup.js` |
-| `40c19b298f6b6173e14de7b3bd0a6dedb56189590e712c80c9863e5557e12b35` | 719454 | `lib/app-main.js` |
+| `0becc315cf1a112c96d83558b431e0f7664c13823c0ff8bd58a788f649bcc307` | 724356 | `lib/app-main.js` |
 | `957c4e77fc8aca948f8c57cb2b940f42b1ab4a6cbace2cd4804c54bbf0c13b3b` | 54684 | `lib/client-auth.js` |
 | `b99b7097f89f1978fdb158b005654286e66ba0734aad6f80fe0db9efa676843b` | 18046 | `lib/csv-import.js` |
 | `6bbd8b3f428bfbb91e899cf1bda8a4d5e199df353ec5133cddd8ec303ff19b04` | 79043 | `lib/dicewords-ui.js` |
@@ -316,7 +316,7 @@ A list without a valid signature means the deployment did not come from the rele
 | `d0e6ab88ec7ec3ef3163b65329e401dfaf69f53427e39d5ed7c7097363a909ba` | 108755 | `ru/index.html` |
 | `74ced32199fc43cee7936d89a2e41872c3269f130e2477cfcd22ff253d5bf31a` | 31855 | `security.html` |
 | `7d442b6357bcf026f66e112025e912f79d98b3302690e39e4455e5c91cc4232e` | 249314 | `sitemap.xml` |
-| `34445ff71b327aac59d0662332d519f2d78dab699e15bbb32d6ef24be581dd1a` | 7427 | `sw.js` |
+| `ea3b5e26c02118d8475b94c61ed4c47f8516d26dc7a3f481cb40ce4a30ded32b` | 7427 | `sw.js` |
 | `33f6731adcb76de32e27d75df1cf954b32cc062b8ef411fb896553bfd8feb0ad` | 19037 | `terms.html` |
 | `ed8d9d2782dabb39f15fafe78789507c6e60067f2103d0b0ee58a532b3b4d193` | 12930 | `tokushoho.html` |
 | `ebe9b8e778eb0a447c4cc495845a7604e690302b40f1d052ff4e3f770cf9dc5e` | 6290 | `tr/download.html` |
